@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Подготовка к НЭ</title>
+<meta name="claude:search" content="A study site for a university English exam in the style of IELTS. It has a 15-day roadmap, trainers for writing, listening, reading and speaking, a vocabulary trainer, and timed full exam sections with answers and explanations. White pages with ballpoint blue and yellow highlighter. Also: IELTS practice, mock tests, exam prep.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700&family=PT+Serif:ital,wght@0,400;0,700;1,400&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#10131f);--ink:light-dark(#14172b,#eceefa);--mut:light-dark(#5a5f7a,#a3a9c6);--line:light-dark(#d9dcea,#2e3450);--soft:light-dark(#f1f3fd,#1a1f33);--pen:light-dark(#2340d9,#8da2ff);--band:light-dark(#2340d9,#2339b5);--mark:#ffe65c;--ok:light-dark(#0a7a4b,#5fd6a0);--no:light-dark(#c22f2f,#ff8f8a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Golos Text",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.15;margin:0 0 .5em;font-weight:700;text-wrap:balance}h1{font-size:clamp(28px,4.5vw,42px)}h2{font-size:24px}h3{font-size:18px}
+p{margin:0 0 .8em}a{color:var(--pen)}small,.mut{color:var(--mut);font-size:14px}
+.w{max-width:1160px;margin:0 auto;padding:0 max(16px,3vw)}
+button,.btn{font:600 16px/1.2 "Golos Text",system-ui,sans-serif;min-height:44px;padding:10px 18px;border-radius:8px;border:1.5px solid var(--pen);background:none;color:var(--pen);cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
+button:hover,.btn:hover{background:var(--soft)}button.p,.btn.p{background:var(--band);border-color:var(--band);color:#fff}button.p:hover,.btn.p:hover{filter:brightness(1.12)}
+button.q{border-color:transparent;color:var(--mut);font-weight:500}button:disabled{opacity:.45;cursor:default}
+:focus-visible{outline:3px solid var(--mark);outline-offset:2px;box-shadow:0 0 0 2px #14172b}
+input,select,textarea{font:16px/1.4 "Golos Text",system-ui,sans-serif;color:var(--ink);background:var(--bg);border:1.5px solid var(--mut);border-radius:6px;padding:8px 10px;min-height:44px;max-width:100%}
+textarea{width:100%;resize:vertical;line-height:1.65}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.scroll{overflow-x:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+#nav{border-bottom:1px solid var(--line);background:var(--bg);position:sticky;top:0;z-index:5}
+#nav .w{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+#nav a{flex:none;padding:14px 12px;color:var(--ink);text-decoration:none;font-weight:500;border-bottom:3px solid transparent}
+#nav a[aria-current]{border-color:var(--pen);color:var(--pen)}
+#bar{display:none;position:sticky;top:0;z-index:6;background:var(--band);color:#fff}
+#bar .w{display:flex;align-items:center;gap:14px;min-height:56px}#bar b{flex:1}#bar button{color:#fff;border-color:#ffffff88}#bar button:hover{background:#ffffff22}
+#clock{font:700 22px/1 "Golos Text",sans-serif;font-variant-numeric:tabular-nums}#clock.low{background:var(--mark);color:#14172b;padding:6px 8px;border-radius:6px}
+body.exam #nav{display:none}body.exam #bar{display:block}
+.band{background:var(--band);color:#fff;padding:clamp(24px,4vw,48px) 0}.band .mut,.band small{color:#dfe4ff}
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(20px,4vw,56px);align-items:center}
+.big{font-size:clamp(84px,13vw,150px);line-height:.9;font-weight:700;letter-spacing:-.04em}
+.today{background:var(--bg);color:var(--ink);border-radius:10px;padding:20px}.band .today .mut,.band .today small{color:var(--mut)}
+.t{display:grid;grid-template-columns:26px minmax(0,1fr) auto;gap:12px;align-items:center;padding:11px 0;border-top:1px solid var(--line);text-decoration:none;color:var(--ink)}
+.t:hover b{color:var(--pen)}.t b{font-weight:600;display:block}.t small{display:block}
+.ck{width:24px;height:24px;border:2px solid var(--mut);border-radius:5px;display:grid;place-items:center;font-size:15px;font-weight:700;line-height:1}
+.t.done .ck{background:var(--mark);border-color:var(--mark);color:#14172b}.t.skip .ck{border-style:dashed}
+.sec{padding-block:clamp(28px,4vw,48px)}
+.days{display:grid;grid-template-columns:repeat(auto-fill,minmax(196px,1fr));gap:10px}
+.days button{display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;text-align:left;border:1.5px solid var(--line);color:var(--ink);padding:12px 14px;font-weight:400;line-height:1.35}
+.days button[aria-pressed=true]{border-color:var(--pen);background:var(--soft)}.days .now{background:var(--mark);color:#14172b;border-color:var(--mark)}.days .now small{color:#4a4520}.days .now[aria-pressed=true]{background:var(--mark);border-color:#14172b}
+.days b{display:block}.days .pb{margin-top:auto}.days small{margin-bottom:2px}.pb{height:6px;flex:none;border-radius:3px;background:light-dark(#14172b1f,#ffffff2b);margin-top:9px;overflow:hidden}.pb i{display:block;height:100%;background:var(--pen)}.now .pb i{background:#14172b}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:12px 44px}
+@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr)}.big{font-size:84px}}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:start}
+.txt{font:17px/1.7 "PT Serif",Georgia,serif}.txt h2{font-family:"Golos Text",sans-serif}
+@media(min-width:900px){.split>.stick{position:sticky;top:72px;max-height:calc(100vh - 90px);overflow:auto;padding-right:14px}}
+@media(max-width:899px){.split{grid-template-columns:minmax(0,1fr)}}
+.qs{display:grid;gap:14px}.qi{padding:10px 0;border-bottom:1px solid var(--line)}.qi.ok{border-left:4px solid var(--ok);padding-left:12px}.qi.no{border-left:4px solid var(--no);padding-left:12px}
+.qi label{display:flex;gap:10px;padding:7px 0;cursor:pointer;align-items:flex-start}.qi input[type=radio],.qi input[type=checkbox]{min-height:0;width:20px;height:20px;margin:2px 0 0;flex:none;accent-color:var(--pen)}
+.qi input[type=text]{width:min(210px,100%);margin:2px 4px}.qi select{width:100%;margin-top:6px}
+.exp{background:var(--soft);border-radius:8px;padding:12px 14px;margin-top:10px;font-size:15px}.exp p:last-child{margin:0}
+mark{background:var(--mark);color:#14172b;padding:1px 3px;border-radius:2px}
+.okc{color:var(--ok);font-weight:600}.noc{color:var(--no);font-weight:600}
+.heads{background:var(--soft);border-radius:8px;padding:12px 16px 12px 40px;margin:0 0 6px}
+.play{background:var(--soft);border-radius:10px;padding:18px;margin-bottom:22px}.play .pb{height:10px}
+.card{max-width:760px;margin:0 auto}.task{font-size:22px;line-height:1.4;font-weight:600;margin-bottom:12px}
+.use{display:inline-block;background:var(--mark);color:#14172b;padding:3px 10px;border-radius:4px;font-weight:600;margin-bottom:14px}
+.opts{display:grid;gap:10px}.opts button{justify-content:flex-start;text-align:left;border-color:var(--line);color:var(--ink);font-weight:500;line-height:1.4}.opts .good{background:var(--ok);border-color:var(--ok);color:light-dark(#fff,#10131f);opacity:1}.opts .bad{border-color:var(--no);color:var(--no);opacity:1}
+.tiles{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}.tiles button{min-width:48px;font-size:20px;padding:8px}
+.slot{min-height:52px;font-size:30px;font-weight:700;text-align:center;letter-spacing:.04em;overflow-wrap:anywhere}
+.wcenter{text-align:center}.wcenter .task{font-size:34px}
+.scores{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:14px 0}.scores div b{font-size:24px;display:block}
+.errs{padding:0;list-style:none;margin:0}.errs li{padding:10px 0;border-top:1px solid var(--line)}
+.model{white-space:pre-line;font:17px/1.7 "PT Serif",Georgia,serif}
+table{border-collapse:collapse;width:100%}td,th{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left}td{font-variant-numeric:tabular-nums}
+details{margin:12px 0}summary{cursor:pointer;font-weight:600;color:var(--pen);padding:8px 0}
+.chart{margin:0 0 18px}.chart b{display:block;margin-bottom:6px}.chart svg{display:block;width:100%}.chart text{fill:var(--ink);font:13px "Golos Text",sans-serif}.lg{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:14px;margin-bottom:6px}.lg i{display:inline-block;width:12px;height:12px;border-radius:2px;margin-right:6px}
+.res{font-size:clamp(56px,9vw,88px);font-weight:700;line-height:1}
+</style>
+<nav id="nav"><div class="w"><a href="#plan">План</a><a href="#writing">Writing</a><a href="#listening">Listening</a><a href="#reading">Reading</a><a href="#speaking">Speaking</a><a href="#words">Слова</a><a href="#exam">Экзамен</a><a href="#about">О формате</a></div></nav>
+<div id="bar"><div class="w"><b id="bart"></b><span id="clock"></span><button id="barx">Выйти</button></div></div>
+<main id="app"><div class="w sec"><p>Загружаю задания…</p></div></main>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
